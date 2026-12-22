@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://thiagosilvapereira01.github.io">
-  <img width="100%" src="https://raw.githubusercontent.com/ThiagoSilvaPereira01/ThiagoSilvaPereira01/main/assets/banner.svg?v=1" alt="Thiago Pereira da Silva — Desenvolvedor Full Stack" />
+  <img width="100%" src="https://raw.githubusercontent.com/ThiagoSilvaPereira01/ThiagoSilvaPereira01/main/assets/banner.svg?v=2" alt="Thiago Pereira da Silva — Desenvolvedor Full Stack" />
 </a>
 
 <br /><br />
 
 <a href="https://thiagosilvapereira01.github.io">
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-thiagosilvapereira01.github.io-0F766E?style=for-the-badge" alt="Abrir portfólio de Thiago Pereira da Silva" />
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-thiagosilvapereira01.github.io-000000?style=for-the-badge" alt="Abrir portfólio de Thiago Pereira da Silva" />
 </a>
 <a href="https://thiagosilvapereira01.github.io/thiago-silva-cv.pdf">
   <img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-1E293B?style=for-the-badge" alt="Baixar currículo em PDF" />
